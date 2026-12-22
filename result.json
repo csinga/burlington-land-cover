@@ -1,0 +1,13 @@
+{
+  "area_ha": {
+    "wetland": 0.36,
+    "forest": 0.09,
+    "town": 0.27,
+    "farm": 0.27
+  },
+  "wetland_patches_ha": [
+    0.27,
+    0.09
+  ],
+  "farm_town_edge_m": 120
+}

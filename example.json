@@ -1,0 +1,23 @@
+{
+  "cell_m": 30,
+  "cover": [
+    [
+      "wetland",
+      "wetland",
+      "forest",
+      "town"
+    ],
+    [
+      "farm",
+      "wetland",
+      "town",
+      "farm"
+    ],
+    [
+      "town",
+      "farm",
+      "wetland",
+      null
+    ]
+  ]
+}
